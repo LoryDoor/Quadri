@@ -8,7 +8,7 @@ Applicazione web Java per la gestione e visualizzazione di una collezione di qua
 
 ## Tecnologie utilizzate
 Il progetto è stato realizzato con l'IDE IntelliJ IDEA Ultimate utilizzando:
-- **Oracle Open JDK 11** (Java 11)
+- **Oracle OpenJDK 11** (Java 11)
 - **Applicazione JavaEE 8**
 - **Java Servlet**
 - **Apache Tomcat** (container servlet)
