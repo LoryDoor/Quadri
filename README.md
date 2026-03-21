@@ -17,18 +17,11 @@ Il progetto è stato realizzato con l'IDE IntelliJ IDEA Ultimate utilizzando:
 ## Funzionamento
 
 ### Inizializzazione
-All'avvio dell'applicazione, le servlet leggono il file CSV e costruiscono una lista di oggetti `Quadro`.
-Il file contiene per ogni opera:
-- identificativo
-- titolo
-- artista
-- data
-- tecnica
-- materiale
-- dimensioni
-- ubicazione
-- descrizioni
-- riferimenti alle immagini
+All'avvio dell'applicazione, le servlet leggono il file CSV secondo il seguente tracciato:
+```
+ID;Titolo;Artista;Data di realizzazione;Tecnica utilizzata;Materiale;Larghezza;Altezza;Spessore;Ubicazione;Descrizione oggetiva;Descrizione soggettiva;Nome file immagine;Fonte immagine
+```
+e costruiscono una lista di oggetti `Quadro`.
 
 ### Pagina principale (`/galleria`)
 La `GalleriaServlet` genera una griglia di card. Ogni card contiene:
